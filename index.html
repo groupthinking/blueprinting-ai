@@ -264,7 +264,7 @@
 
     <div class="hero-visual" aria-label="Example of a Workflow Blueprint session outline and a draft follow-up held for approval">
       <picture><source type="image/webp" srcset="bp-hero2-640.webp 640w, bp-hero2-960.webp 960w, bp-hero2.webp 1376w" sizes="(max-width: 960px) 100vw, 640px"><img class="hero-photo" src="bp-hero2.jpg" alt="White board-and-batten farmhouse gable with a dark metal roof and a black wall lantern against a clear pale-blue sky" width="1376" height="768" fetchpriority="high" decoding="async"></picture>
-      <div class="ui-card ui-log ui-plan" aria-hidden="true">
+      <div class="ui-card ui-log ui-plan" aria-hidden="true" inert>
         <div class="ui-card-head">
           <span class="ui-title">Workflow Blueprint</span>
           <span class="ui-tag">Example</span>
@@ -276,7 +276,7 @@
           <li><span class="r-time">Step 3</span><span class="r-who">Set up one working tool</span><span class="pill pill-blue">You keep it</span></li>
         </ul>
       </div>
-      <div class="ui-card ui-sms" aria-hidden="true">
+      <div class="ui-card ui-sms" aria-hidden="true" inert>
         <div class="sms-head">
           <span class="sms-from">Draft follow-up</span>
           <span class="sms-sub">Example &middot; waits for owner approval</span>
@@ -456,10 +456,13 @@
         </ul>
       </div>
       <div class="feature-visual panel-soft">
-        <div class="table-card">
-          <div class="ui-card-head"><span class="ui-title">Lead log &middot; This week</span><span class="ui-tag">Example</span></div>
+        <div class="table-card" tabindex="0" aria-labelledby="lead-log-caption">
           <table class="lead-table">
-            <thead><tr><th>When</th><th>Caller</th><th>Request</th><th>Status</th></tr></thead>
+            <caption id="lead-log-caption">
+              <span class="cap-row"><span class="ui-title">Lead log &middot; This week</span><span class="ui-tag">Example</span></span>
+              <span class="visually-hidden">Example data, not real customers.</span>
+            </caption>
+            <thead><tr><th scope="col">When</th><th scope="col">Caller</th><th scope="col">Request</th><th scope="col">Status</th></tr></thead>
             <tbody>
               <tr><td>Mon 8:12 AM</td><td>(913) 555-0164</td><td>Clogged main line</td><td><span class="pill pill-blue">Replied</span></td></tr>
               <tr><td>Tue 12:40 PM</td><td>(816) 555-0119</td><td>&mdash;</td><td><span class="pill pill-muted">Texted back</span></td></tr>
@@ -511,24 +514,32 @@
     </div>
     <ol class="steps">
       <li class="step">
-        <span class="step-num">1</span>
-        <h3>A call goes unanswered</h3>
-        <p>Someone calls your shop&rsquo;s usual number and nobody can get to the phone in time. The call forwards to your dedicated Blueprinting text line.</p>
+        <div class="step-body">
+          <span class="step-num">1</span>
+          <h3>A call goes unanswered</h3>
+          <p>Someone calls your shop&rsquo;s usual number and nobody can get to the phone in time. The call forwards to your dedicated Blueprinting text line.</p>
+        </div>
       </li>
       <li class="step">
-        <span class="step-num">2</span>
-        <h3>The caller gets a text</h3>
-        <p>Within seconds, that line texts them back with your shop&rsquo;s name, letting them know you got their call and asking what they need.</p>
+        <div class="step-body">
+          <span class="step-num">2</span>
+          <h3>The caller gets a text</h3>
+          <p>Within seconds, that line texts them back with your shop&rsquo;s name, letting them know you got their call and asking what they need.</p>
+        </div>
       </li>
       <li class="step">
-        <span class="step-num">3</span>
-        <h3>You get the conversation</h3>
-        <p>Their reply goes to your phone with the details of the job, so you can respond when you&rsquo;re free.</p>
+        <div class="step-body">
+          <span class="step-num">3</span>
+          <h3>You get the conversation</h3>
+          <p>Their reply goes to your phone with the details of the job, so you can respond when you&rsquo;re free.</p>
+        </div>
       </li>
       <li class="step">
-        <span class="step-num">4</span>
-        <h3>The lead is logged</h3>
-        <p>Every missed call and text thread is saved, so you can see who reached out and follow up on anyone you haven&rsquo;t booked.</p>
+        <div class="step-body">
+          <span class="step-num">4</span>
+          <h3>The lead is logged</h3>
+          <p>Every missed call and text thread is saved, so you can see who reached out and follow up on anyone you haven&rsquo;t booked.</p>
+        </div>
       </li>
     </ol>
   </div>
@@ -847,10 +858,10 @@
   </div>
 </footer>
 
-<div class="mbar">
+<nav class="mbar" aria-label="Quick actions">
   <a class="btn btn-primary" href="tel:+19048097188" aria-label="Call our AI assistant at (904) 809-7188" x-apple-data-detectors="false">Call</a>
   <a class="btn btn-secondary" href="mailto:hello@blueprinting.ai?subject=Free%20Workflow%20Blueprint%20session" aria-label="Email to book a free session">Email</a>
-</div>
+</nav>
 
 <script src="app.js"></script>
 </body>
