@@ -20,6 +20,10 @@
 <meta name="twitter:description" content="A practical AI workflow studio for businesses of any size. Free Workflow Blueprint sessions, plus modular workflows for leads, inboxes, spreadsheets and SOPs.">
 <meta name="twitter:image" content="https://blueprinting.ai/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="alternate" type="text/markdown" href="index.md" title="Markdown version of this page">
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
@@ -263,7 +267,7 @@
     </div>
 
     <div class="hero-visual" aria-label="Example of a Workflow Blueprint session outline and a draft follow-up held for approval">
-      <picture><source type="image/webp" srcset="bp-hero2-640.webp 640w, bp-hero2-960.webp 960w, bp-hero2.webp 1376w" sizes="(max-width: 960px) 100vw, 640px"><img class="hero-photo" src="bp-hero2.jpg" alt="White board-and-batten farmhouse gable with a dark metal roof and a black wall lantern against a clear pale-blue sky" width="1376" height="768" fetchpriority="high" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="bp-hero2-640.avif 640w, bp-hero2-960.avif 960w, bp-hero2.avif 1376w" sizes="(max-width: 960px) 100vw, 640px" width="1376" height="768"><source type="image/webp" srcset="bp-hero2-640.webp 640w, bp-hero2-960.webp 960w, bp-hero2.webp 1376w" sizes="(max-width: 960px) 100vw, 640px" width="1376" height="768"><img class="hero-photo" src="bp-hero2.jpg" alt="White board-and-batten farmhouse gable with a dark metal roof and a black wall lantern against a clear pale-blue sky" width="1376" height="768" fetchpriority="high" decoding="async"></picture>
       <div class="ui-card ui-log ui-plan" aria-hidden="true">
         <div class="ui-card-head">
           <span class="ui-title">Workflow Blueprint</span>
@@ -790,6 +794,15 @@
         <p>Email <a href="mailto:hello@blueprinting.ai">hello@blueprinting.ai</a> or call <a href="tel:+19048097188">(904) 809-7188</a>.</p>
       </div>
     </div>
+  </div>
+</section>
+<section class="llm-bar" aria-labelledby="llm-h">
+  <div class="container llm-bar-in">
+    <p id="llm-h" class="llm-h">Page text for an assistant</p>
+    <p id="copy-llm-help">Copies the markdown version of this page.</p>
+    <a href="index.md">Markdown version</a>
+    <button type="button" class="btn btn-secondary btn-sm" id="copy-llm" aria-describedby="copy-llm-help">Copy for LLM</button>
+    <p class="llm-status" id="copy-llm-status" role="status" aria-live="polite"></p>
   </div>
 </section>
 </main>

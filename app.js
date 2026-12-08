@@ -70,3 +70,40 @@
       .then(function(){if(timer)clearTimeout(timer);btn.disabled=false;btn.classList.remove('is-loading');btn.textContent='Request my free pilot';});
   });
 })();
+(function(){
+  var button=document.getElementById('copy-llm');
+  var status=document.getElementById('copy-llm-status');
+  if(!button||!status)return;
+  function say(text){status.textContent=text;}
+  function fallbackCopy(text){
+    var area=document.createElement('textarea');
+    area.value=text;
+    area.setAttribute('readonly','');
+    area.style.position='fixed';
+    area.style.left='0';
+    area.style.top='0';
+    area.style.opacity='0';
+    document.body.appendChild(area);
+    area.select();
+    var ok=false;
+    try{ok=document.execCommand('copy');}catch(e){ok=false;}
+    document.body.removeChild(area);
+    return ok;
+  }
+  button.addEventListener('click',function(){
+    button.disabled=true;
+    say('Copying…');
+    fetch('index.md',{headers:{'Accept':'text/markdown,text/plain'}}).then(function(res){
+      if(!res.ok)throw new Error('status '+res.status);
+      return res.text();
+    }).then(function(text){
+      if(!text||text.charAt(0)!=='#')throw new Error('not markdown');
+      var clip=navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(text):Promise.reject(new Error('no clipboard'));
+      return clip.then(function(){return true;},function(){return fallbackCopy(text);}).then(function(ok){
+        say(ok?'Copied the markdown version of this page.':'Could not copy. Use the Markdown version link.');
+      });
+    }).catch(function(){
+      say('Could not copy. Use the Markdown version link.');
+    }).then(function(){button.disabled=false;});
+  });
+})();
