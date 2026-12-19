@@ -1,0 +1,20 @@
+# Blueprinting
+
+> Blueprinting is a practical, modular AI workflow studio. Bring a daily bottleneck to a free Workflow Blueprint session and leave with one working, low-maintenance tool.
+
+Blueprinting helps businesses of any size find the one daily bottleneck AI can fix, then builds a simple workflow the team can keep running. Anything customer-facing starts as a draft for a person to approve. Missed-call text-back for plumbing, HVAC, and electrical shops is a separate flat-price service: a 14-day free pilot, then $150 per month per shop, with no contract.
+
+## Pages
+
+- [Home](https://blueprinting.ai/): Practical AI workflows, the free session, example workflows, and missed-call text-back
+- [Markdown version of the homepage](https://blueprinting.ai/index.md): The same page as Markdown
+- [Privacy Policy](https://blueprinting.ai/privacy.html): How caller information and pilot-form data are handled
+- [Terms of Service and SMS Terms](https://blueprinting.ai/terms.html): Service terms and text-message consent
+
+## Contact
+
+- General: hello@blueprinting.ai
+- Sales: sales@blueprinting.ai
+- Support: support@blueprinting.ai
+- Phone: +1-904-809-7188 (call the AI assistant)
+- Location: Shawnee, KS, Kansas City metro
